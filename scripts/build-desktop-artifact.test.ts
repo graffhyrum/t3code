@@ -579,7 +579,7 @@ it.layer(NodeServices.layer)("build-desktop-artifact", (it) => {
         ["t3code", "t3code-dev"],
       );
       assert.strictEqual(
-        resolveDesktopBuildIconAssets("0.1.12-graff.2").linuxIconPng,
+        resolveDesktopBuildIconAssets("0.1.13-graff.1").linuxIconPng,
         "assets/graff/green-universal-1024.png",
       );
     }),
