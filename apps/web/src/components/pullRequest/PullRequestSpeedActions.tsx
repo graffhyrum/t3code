@@ -111,8 +111,7 @@ export function PullRequestSpeedActions<Entry extends PullRequestSpeedActionEntr
                 disabled={
                   !canWrite ||
                   busy ||
-                  (action === "merge" &&
-                    (entry.stack !== undefined || entry.mergeBlocked === true))
+                  (action === "merge" && (entry.stack !== undefined || entry.mergeBlocked === true))
                 }
                 aria-label={resolve(ACTIONS[action].numbered, { number: entry.number })}
                 onClick={() => void perform(action)}
